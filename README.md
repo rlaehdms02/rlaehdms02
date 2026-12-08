@@ -20,7 +20,7 @@
 | [vision-action-platform](https://github.com/rlaehdms02/vision-action-platform) | 영상 속 사람별 운동 동작을 판별하는 동작추론 웹 서비스 | Django, FastAPI, Celery, Docker |
 | [조각김치 이물검출](https://github.com/kimss5328-max/4_Vison/tree/feature/drf-setup) | 조각김치 이미지 라벨링부터 YOLO11 이물 검출, 검사 웹 서비스까지 만드는 팀 프로젝트 | YOLO11, Django DRF, FastAPI |
 | [MediTech](https://github.com/rlaehdms02/capstone25-mediteches) | 바디맵 증상 입력, AI 증상 분석, 진료 녹음 정리를 지원하는 의료 보조 웹 앱 (캡스톤 팀 프로젝트) | Next.js, Express, OpenAI API |
-| [Digital Twin](https://github.com/rlaehdms02/-Digital_Twin) | [한 줄 설명] | [사용 기술] |
+| [SafeExit](https://github.com/rlaehdms02/-Digital_Twin) | QR 위치 인식과 동적 경로 계산으로 화재 시 안전한 대피 경로를 안내하는 실내 대피 디지털 트윈 | FastAPI, WebSocket, NetworkX, Unity |
 
 ## 📊 GitHub 통계
 
